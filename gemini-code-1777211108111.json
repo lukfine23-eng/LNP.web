@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "title": {
+      "en": "Exquisite Finishes for Superior Properties",
+      "es": "Acabados Exquisitos para Propiedades Superiores"
+    },
+    "subtitle": {
+      "en": "Masterful painting and deck restoration tailored for luxury homes.",
+      "es": "Maestría en pintura y restauración de decks para hogares de lujo."
+    },
+    "cta": {
+      "en": "Get an Instant Quote",
+      "es": "Obtén una Cotización Instantánea"
+    }
+  },
+  "features": [
+    {
+      "title": { "en": "Airless Precision", "es": "Precisión Airless" },
+      "description": { 
+        "en": "Flawless, uniform finishes using advanced spray technology.", 
+        "es": "Acabados uniformes e impecables con tecnología de pulverización avanzada." 
+      }
+    },
+    {
+      "title": { "en": "Hand-Sanded Detail", "es": "Detalle Lijado a Mano" },
+      "description": { 
+        "en": "Meticulous surface preparation for premium wood textures.", 
+        "es": "Preparación meticulosa para texturas de madera de primera calidad." 
+      }
+    },
+    {
+      "title": { "en": "Total Restoration", "es": "Restauración Total" },
+      "description": { 
+        "en": "Revitalizing fences, furniture, and decks to original glory.", 
+        "es": "Revitalizamos cercas, muebles y decks a su gloria original." 
+      }
+    }
+  ],
+  "how_it_works": {
+    "step_1": { "en": "Explore Portfolio", "es": "Explora el Portfolio" },
+    "step_2": { "en": "AI-Powered Quote", "es": "Cotización con IA" },
+    "step_3": { "en": "Data Analysis", "es": "Análisis de Datos" },
+    "step_4": { "en": "Personal Consultation", "es": "Consulta Personal" }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": { "en": "Custom Solutions", "es": "Soluciones a Medida" },
+  "tier_bespoke": {
+    "name": { "en": "Project Based", "es": "Por Proyecto" },
+    "price": { "en": "Inquire", "es": "Consultar" },
+    "features": [
+      { "en": "On-site assessment", "es": "Evaluación en el sitio" },
+      { "en": "Premium material selection", "es": "Selección de materiales premium" },
+      { "en": "Project timeline guarantee", "es": "Garantía de tiempos de ejecución" }
+    ]
+  }
+}

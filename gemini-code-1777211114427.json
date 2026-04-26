@@ -1,0 +1,16 @@
+{
+  "contact": {
+    "email": "lukfine23@gmail.com",
+    "cta": { "en": "Let's Start Your Project", "es": "Iniciemos su Proyecto" }
+  },
+  "faq": [
+    {
+      "question": { "en": "What is our experience?", "es": "¿Cuál es nuestra experiencia?" },
+      "answer": { "en": "Extensive expertise in high-end residential restoration across Australia.", "es": "Amplia experiencia en restauración residencial de lujo en toda Australia." }
+    },
+    {
+      "question": { "en": "What warranty do we provide?", "es": "¿Qué garantía brindamos?" },
+      "answer": { "en": "We guarantee professional adherence and long-lasting protection on all surfaces.", "es": "Garantizamos adherencia profesional y protección duradera en todas las superficies." }
+    }
+  ]
+}
